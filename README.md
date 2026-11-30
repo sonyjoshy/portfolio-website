@@ -1,16 +1,55 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🌐 Sony Joseph - Personal Portfolio
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio website! This portfolio showcases my skills, projects, education, and experience as a Software Developer and Frontend Developer. It serves as a central hub where recruiters, employers, and fellow developers can explore my work, technical expertise, and professional journey.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Overview
 
-## React Compiler
+This portfolio was built to highlight my passion for web development, UI/UX design, and modern technologies. It features a clean, responsive, and user-friendly interface that provides insights into my background, technical skills, certifications, and project portfolio.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✨ Features
 
-## Expanding the Oxlint configuration
+* Responsive design for desktop, tablet, and mobile devices
+* Modern and intuitive user interface
+* About Me section with career objectives and background
+* Technical skills showcase
+* Featured projects with descriptions and technologies used
+* Education and certifications
+* Contact section for professional networking and opportunities
+* Smooth navigation and optimized performance
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 🛠️ Tech Stack
+
+* React.js
+* JavaScript
+* HTML5
+* CSS3
+* React Icons
+* Responsive Web Design
+
+### 📂 Featured Projects
+
+#### AI Resume Analyzer
+
+An AI-powered application that analyzes resumes against job descriptions and provides ATS scoring with actionable feedback.
+
+#### CCTVIntel
+
+A Prompt-Based AI CCTV Search System that enables users to retrieve specific events, objects, and activities from surveillance footage using natural language queries.
+
+### 🎯 Purpose
+
+The goal of this portfolio is to demonstrate my technical capabilities, problem-solving skills, and project experience while providing a professional online presence for recruiters and potential employers.
+
+### 📬 Contact
+
+Feel free to connect with me for collaboration, internships, or full-time opportunities.
+
+* LinkedIn: https://www.linkedin.com/in/sonyjoseph2004/
+* GitHub: https://github.com/sonyjoshy
+* Email: sonyjoshy21@gmail.com
+
+---
+
+⭐ If you like this portfolio, feel free to explore the code and provide feedback!
+
